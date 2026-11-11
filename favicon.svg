@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#13100e"/>
-  <rect x="8" y="8" width="48" height="48" rx="9" fill="none" stroke="#e07a1f" stroke-width="2.5" opacity=".35"/>
-  <text x="32" y="44" font-family="Bebas Neue, Impact, sans-serif" font-size="34" fill="#e07a1f" text-anchor="middle">P</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="7" fill="#0e1216"/><path d="M20 4l3.5 10.9L34.5 18l-11 3.2L20 36l-3.5-14.800L5.5 18l11-3.100z" fill="#d27f3c"/></svg>

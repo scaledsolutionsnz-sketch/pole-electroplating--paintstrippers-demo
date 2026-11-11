@@ -2,329 +2,261 @@
 <html lang="en-NZ">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pole Electroplating &amp; Paintstrippers | Electroplating &amp; Paint Stripping, Christchurch</title>
-<meta name="description" content="Christchurch electroplating and chemical paint stripping at 80 Mowbray Street, Phillipstown. Zinc, copper, chrome and nickel plating, electropolishing, dip stripping, rust removal and reconditioning. Phone 03 366 0183.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta property="og:title" content="Pole Electroplating & Paintstrippers — Christchurch metal finishing">
-<meta property="og:description" content="Zinc, chrome and nickel plating plus chemical paint stripping and rust removal across Canterbury.">
+<meta name="description" content="Chrome, zinc, copper and nickel plating, electropolishing, paint stripping and rust removal in Christchurch. 80 Mowbray Street, Phillipstown. Call 03 366 0183.">
+<meta property="og:title" content="Pole Electroplating &amp; Paintstrippers | Christchurch">
+<meta property="og:description" content="Chrome, zinc, copper and nickel plating, electropolishing, paint stripping and rust removal. Rated 4.5 from 17 Google reviews.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=70">
+<meta property="og:image" content="https://pole-electroplating-paintstrippers.vercel.app/img/og.jpg">
+<meta name="theme-color" content="#0e1216">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-1-1600.webp" imagesrcset="img/hero-1-900.webp 900w, img/hero-1-1600.webp 1600w, img/hero-1-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Intro overlay -->
-<div class="intro" aria-hidden="true">
-  <div class="intro-mark">
-    <div class="brand-mark">P</div>
-    <b>POLE</b>
-    <span>Electroplating &amp; Paintstrippers</span>
-    <div class="intro-bar"><i></i></div>
-  </div>
-</div>
-
-<!-- Nav -->
-<header class="nav">
-  <a class="brand" href="index.html">
-    <span class="brand-mark">P</span>
-    <span class="brand-name">Pole<small>Plating &amp; Stripping</small></span>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Pole Electroplating and Paintstrippers, home">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l3.6 11.2L35 17.5l-11.4 3.3L20 37l-3.6-16.2L5 17.5l11.4-3.3z" fill="currentColor"/></svg>
+    <span class="brand-text"><b>Pole</b><small>Electroplating &amp; Paintstrippers</small></span>
   </a>
-  <nav class="nav-links">
+  <nav class="nav-links" id="navLinks" aria-label="Main">
     <a href="#services">Services</a>
     <a href="#about">About</a>
-    <a href="#crew">Workshop</a>
     <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
-  <div class="nav-cta">
-    <a class="nav-phone" href="tel:+6433660183"><span>&#9742;</span> 03 366 0183</a>
-    <a class="btn btn--primary" href="#contact">Get a Quote</a>
-    <button class="nav-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-  </div>
+  <a class="nav-call" href="tel:+6433660183">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z" fill="currentColor"/></svg>
+    <span>03 366 0183</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
 </header>
 
-<!-- Hero -->
+<main id="top">
+
 <section class="hero">
-  <div class="hero-slides">
-    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1900&q=80')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1900&q=80')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&w=1900&q=80')"></div>
+  <div class="hero-slides" aria-hidden="true">
+    <img class="slide is-on" src="img/hero-1-1600.webp" srcset="img/hero-1-900.webp 900w, img/hero-1-1600.webp 1600w, img/hero-1-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="" fetchpriority="high">
+    <img class="slide" src="img/hero-2-1600.webp" srcset="img/hero-2-900.webp 900w, img/hero-2-1600.webp 1600w, img/hero-2-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="" loading="lazy">
+    <img class="slide" src="img/hero-3-1600.webp" srcset="img/hero-3-900.webp 900w, img/hero-3-1600.webp 1600w, img/hero-3-2560.webp 2560w" sizes="100vw" width="2560" height="1922" alt="" loading="lazy">
   </div>
-  <div class="hero-overlay"></div>
   <div class="hero-inner">
-    <p class="eyebrow">Christchurch &middot; Metal Finishing</p>
-    <h1>Electroplating &amp; paint stripping done <em>properly</em>.</h1>
-    <p class="hero-sub">Zinc, copper, chrome and nickel plating, electropolishing, chemical dip stripping and rust removal — for classic car restorers, fabricators and manufacturers across Canterbury.</p>
-    <div class="hero-actions">
-      <a class="btn btn--primary" href="#contact">Get a Quote</a>
-      <a class="btn btn--ghost" href="tel:+6433660183">Call 03 366 0183</a>
+    <p class="eyebrow">Phillipstown, Christchurch · Metal finishing</p>
+    <h1>Chrome plating and paint stripping in Christchurch</h1>
+    <p class="hero-sub">Chrome, zinc, copper and nickel plating, electropolishing, paint stripping and rust removal. Bring us the part and we'll tell you what it needs.</p>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="tel:+6433660183">Call 03 366 0183</a>
+      <a class="btn btn-line" href="#contact">Get a quote</a>
     </div>
-    <div class="hero-tags">
-      <span>Zinc, Copper &amp; Chrome Plating</span>
-      <span>Electropolishing</span>
-      <span>Chemical Paint Stripping</span>
-      <span>Rust Removal</span>
+    <a class="rating" href="https://www.google.com/maps?cid=14535220544212599023" target="_blank" rel="noopener" aria-label="Rated 4.5 out of 5 from 17 Google reviews. Opens Google Maps.">
+      <span class="stars" aria-hidden="true">
+        <svg viewBox="0 0 120 24"><defs><linearGradient id="half"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="currentColor" stop-opacity=".28"/></linearGradient></defs><g fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/><path d="M36 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L36 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M60 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L60 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M84 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L84 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></g><path fill="url(#half)" d="M108 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8-6.1-3.3-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></svg>
+      </span>
+      <span><b>4.5</b> from 17 Google reviews</span>
+    </a>
+  </div>
+</section>
+
+<section class="trust" aria-label="Why people bring their parts here">
+  <div class="wrap trust-grid">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 005 9.500C5 14.900 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+      <div><h3>A real Christchurch workshop</h3><p>80 Mowbray Street, Phillipstown. Drop your parts in and talk to the people doing the work.</p></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 7v10a3 3 0 003 3h4a3 3 0 003-3V7M9 4h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M8 13c1.300-1 2.700-1 4 0s2.700 1 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <div><h3>Plating and stripping under one roof</h3><p>Old coating off, rust out, new finish on. One shop, one conversation.</p></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.600 5.600 6.100.700-4.500 4.200 1.200 6L12 16.600 6.600 19.500l1.200-6L3.300 9.300l6.100-.700z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      <div><h3>4.5 stars from 17 Google reviews</h3><p>Classic car owners, bike restorers and trades who came back with the next job.</p></div>
     </div>
   </div>
 </section>
 
-<!-- Trust strip -->
-<section class="trust">
+<section class="services band-light" id="services">
   <div class="wrap">
-    <div class="trust-grid">
-      <div class="trust-item reveal">
-        <div class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <div><h3>Christchurch Based</h3><p>Local workshop serving Canterbury restorers, trades and manufacturers — drop parts off or arrange pickup.</p></div>
-      </div>
-      <div class="trust-item reveal">
-        <div class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.2-6.3-4.6L5.7 20.8 8 13.6 2 9.2h7.6z"/></svg></div>
-        <div><h3>Finish That Lasts</h3><p>Clean, even plating and correctly stripped bare metal — prepped right so the coating bonds and holds up.</p></div>
-      </div>
-      <div class="trust-item reveal">
-        <div class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg></div>
-        <div><h3>Honest Quotes</h3><p>We look at the part, tell you what it needs and what it'll cost — no surprises once the job is in.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Services -->
-<section class="section section--bone" id="services">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">What We Do</p>
-      <h2>Plating &amp; stripping services</h2>
-      <p>Surface prep, plating and paint removal for metal parts of all sizes. Below are the services we're commonly asked for — tell us what you've got and we'll advise the right process.</p>
-    </div>
+    <p class="eyebrow dark">What we do</p>
+    <h2>Plating, polishing and stripping for metal parts</h2>
+    <p class="lead">One-off restoration pieces through to batches of brackets and fittings. Tell us what the part is and what it has to do, and we'll point you at the right finish.</p>
     <div class="svc-grid">
-      <article class="svc-card reveal">
-        <span class="svc-num">01</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg></div>
-        <h3>Zinc Plating</h3>
-        <p>Bright and yellow-passivate zinc for brackets, fasteners, fittings and fabricated parts that need corrosion protection.</p>
+      <article class="svc svc-wide">
+        <img src="img/svc-chrome-960.webp" srcset="img/svc-chrome-960.webp 960w, img/svc-chrome-1920.webp 1920w" sizes="(min-width:900px) 60vw, 100vw" width="1920" height="1288" loading="lazy" alt="Chrome bumper and headlight surrounds on a classic car">
+        <div class="svc-body"><span class="svc-no">01</span><h3>Chrome plating</h3><p>Bumpers, trim, grilles, handlebars and fittings brought back to a bright chrome finish.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">02</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></div>
-        <h3>Chrome Plating</h3>
-        <p>Decorative bright chrome for bumpers, trim, grilles and show-quality restoration parts — mirror finish, evenly laid.</p>
+      <article class="svc">
+        <img src="img/svc-zinc-960.webp" srcset="img/svc-zinc-960.webp 960w, img/svc-zinc-1920.webp 1920w" sizes="(min-width:900px) 40vw, 100vw" width="1920" height="1278" loading="lazy" alt="Plated nuts and bolts">
+        <div class="svc-body"><span class="svc-no">02</span><h3>Zinc plating</h3><p>Corrosion protection for bolts, brackets, fasteners and fabricated steel parts.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">03</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18"/><circle cx="8" cy="12" r="3"/><circle cx="16" cy="12" r="3"/></svg></div>
-        <h3>Copper &amp; Nickel Plating</h3>
-        <p>Copper and hard-wearing nickel — a durable finish in its own right, or the base layer that gives chrome its depth and shine.</p>
+      <article class="svc">
+        <img src="img/svc-copper-960.webp" srcset="img/svc-copper-960.webp 960w, img/svc-copper-1920.webp 1920w" sizes="(min-width:900px) 33vw, 100vw" width="1920" height="1280" loading="lazy" alt="A copper-coloured machined part">
+        <div class="svc-body"><span class="svc-no">03</span><h3>Copper and nickel plating</h3><p>A finish in their own right, and the layers underneath that give chrome its depth.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">04</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M8 12h8"/></svg></div>
-        <h3>Electropolishing</h3>
-        <p>Electrochemical polishing that smooths, brightens and deburrs stainless and other metals for a clean, even, corrosion-resistant finish.</p>
+      <article class="svc">
+        <img src="img/svc-polish-960.webp" srcset="img/svc-polish-960.webp 960w, img/svc-polish-1920.webp 1920w" sizes="(min-width:900px) 33vw, 100vw" width="1920" height="1440" loading="lazy" alt="Bright polished steel components">
+        <div class="svc-body"><span class="svc-no">04</span><h3>Electropolishing</h3><p>Smooths and brightens stainless and other metals for a clean, even surface.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">05</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20h14M7 16l-2 4M17 16l2 4"/><path d="M8 16V8a4 4 0 0 1 8 0v8z"/></svg></div>
-        <h3>Chemical Paint Stripping</h3>
-        <p>Dip stripping that lifts old paint, powder coat and primer off metal without sandblasting damage — back to clean bare steel.</p>
+      <article class="svc">
+        <img src="img/svc-strip-960.webp" srcset="img/svc-strip-960.webp 960w, img/svc-strip-1920.webp 1920w" sizes="(min-width:900px) 33vw, 100vw" width="1920" height="1282" loading="lazy" alt="A classic car body taken back to bare metal">
+        <div class="svc-body"><span class="svc-no">05</span><h3>Paint stripping</h3><p>Old paint taken off metal parts and panels, back to bare metal and ready for the next coat.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">06</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M11 7l6 6"/></svg></div>
-        <h3>Rust &amp; Scale Removal</h3>
-        <p>Derusting baths that clear corrosion and mill scale from older parts so they're sound and ready to plate or paint.</p>
+      <article class="svc">
+        <img src="img/svc-rust-960.webp" srcset="img/svc-rust-960.webp 960w, img/svc-rust-1920.webp 1920w" sizes="(min-width:900px) 40vw, 100vw" width="1920" height="1280" loading="lazy" alt="Rust and flaking paint on an old steel panel">
+        <div class="svc-body"><span class="svc-no">06</span><h3>Rust removal</h3><p>Rust and scale cleared from older parts so they're sound before they're plated or painted.</p></div>
       </article>
-      <article class="svc-card reveal">
-        <span class="svc-num">07</span>
-        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.8 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></div>
-        <h3>Reconditioning &amp; Repairs</h3>
-        <p>Strip, repair and replate work for vintage, classic and one-off parts — careful handling of delicate castings, trim and hardware.</p>
+      <article class="svc svc-wide">
+        <img src="img/svc-recon-960.webp" srcset="img/svc-recon-960.webp 960w, img/svc-recon-1920.webp 1920w" sizes="(min-width:900px) 60vw, 100vw" width="1920" height="1280" loading="lazy" alt="Chrome guards and spoked wheel on a vintage motorcycle">
+        <div class="svc-body"><span class="svc-no">07</span><h3>Reconditioning and repairs</h3><p>Strip, repair and replate work on vintage, classic and one-off parts that can't just be replaced.</p></div>
       </article>
     </div>
+    <p class="photo-note">Photos on this page are illustrative. Photos of our own work are on the way.</p>
   </div>
 </section>
 
-<!-- About -->
-<section class="section section--bone2" id="about">
+<section class="steps band-dark" aria-label="How a job runs">
   <div class="wrap">
-    <div class="about-grid">
-      <div class="about-media reveal">
-        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=80" alt="Metal workshop bench with tools and parts ready for finishing" width="1100" height="825" loading="lazy">
-        <div class="about-tag"><b>Pole</b><span>Plating &amp; Stripping</span></div>
-      </div>
-      <div class="about-copy reveal">
-        <p class="eyebrow">About the Workshop</p>
-        <h2>A Christchurch metal finishing shop that treats your parts like its own</h2>
-        <p>Pole Electroplating &amp; Paintstrippers handles the messy, exacting end of metalwork — getting old coatings off and fresh plating on, so your parts come back clean, protected and looking right.</p>
-        <p>Whether it's a single bumper for a restoration, a batch of brackets off a production line, or a rusty gate that needs stripping back, we work out the right process for the part in front of us and do it properly.</p>
-        <ul class="check">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg> Locally owned and operated in Christchurch</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg> Clear quotes before any work starts</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg> Careful handling of delicate and one-off parts</li>
-        </ul>
-        <a class="btn btn--dark" href="#contact" style="margin-top:28px">Talk to us about your parts</a>
-      </div>
+    <p class="eyebrow">How a job runs</p>
+    <h2>From your bench to ours and back</h2>
+    <ol class="step-list">
+      <li><span>1</span><h3>Tell us about the part</h3><p>Call or email with what it is and what you want done. A couple of photos help.</p></li>
+      <li><span>2</span><h3>Drop it in or send it</h3><p>Bring it to Mowbray Street, or courier it to us if you're out of town.</p></li>
+      <li><span>3</span><h3>We do the work</h3><p>Stripped, cleaned up and plated or polished in our workshop.</p></li>
+      <li><span>4</span><h3>Pick it up</h3><p>We let you know when it's ready to collect or send back.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about band-light" id="about">
+  <div class="wrap about-grid">
+    <figure class="about-img">
+      <img src="img/about-960.webp" srcset="img/about-960.webp 960w, img/about-1920.webp 1920w" sizes="(min-width:900px) 45vw, 100vw" width="1920" height="1280" loading="lazy" alt="A pile of bright plated metal parts">
+      <figcaption>Metal finishing, Christchurch</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow dark">About the workshop</p>
+      <h2>The messy, careful end of metalwork</h2>
+      <p>Pole Electroplating &amp; Paintstrippers is a Christchurch metal finishing workshop on Mowbray Street in Phillipstown. We take the old coating off and put the right one back on.</p>
+      <p>Customers bring us bumpers and trim off classic cars, vintage bike parts, claw feet off old baths, and brackets and fittings from local trades. If it's metal and it needs stripping, plating or polishing, ask us.</p>
+      <ul class="ticks">
+        <li>Christchurch workshop you can walk into</li>
+        <li>Parts couriered in from outside the city are welcome</li>
+        <li>Straight advice on what a part needs before we start</li>
+      </ul>
+      <a class="btn btn-dark" href="#contact">Talk to us about your parts</a>
     </div>
   </div>
 </section>
 
-<!-- Crew -->
-<section class="section section--dark" id="crew">
+<section class="team band-bone" aria-label="Who you'll deal with">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">The Workshop</p>
-      <h2>Who's on the tanks</h2>
-      <p>A small, hands-on shop. The people who quote your job are the people who do it.</p>
-    </div>
-    <div class="crew-grid">
-      <article class="crew-card reveal">
-        <div class="crew-avatar">TP</div>
-        <h3>Tony</h3>
-        <div class="crew-role">Owner / Plater</div>
-        <p>Runs the workshop and the plating line — your first point of contact for quotes, process advice and timeframes.</p>
-      </article>
-      <article class="crew-card reveal">
-        <div class="crew-avatar">WS</div>
-        <h3>Stripping &amp; Prep</h3>
-        <div class="crew-role">Surface Preparation</div>
-        <p>Handles the dip stripping, derusting and masking so every part hits the plating tanks clean and sound.</p>
-        <span class="badge">Example role</span>
-      </article>
-      <article class="crew-card reveal">
-        <div class="crew-avatar">QF</div>
-        <h3>Finishing &amp; QC</h3>
-        <div class="crew-role">Polishing &amp; Checks</div>
-        <p>Polishing, buffing and the final once-over before anything leaves the shop and goes back to you.</p>
-        <span class="badge">Example role</span>
-      </article>
+    <p class="eyebrow dark">Who you'll deal with</p>
+    <h2>The people on the tanks</h2>
+    <div class="team-grid">
+      <article class="person"><h3>Tony</h3><p class="role">Owner</p><p>Runs the workshop. Your first call for a quote, advice on the right process, or to check on a job.</p></article>
+      <article class="person"><h3>Jess</h3><p class="role">Part of the team</p><p>Thanked by name alongside Tony in customer reviews for going the extra mile on a tricky chrome job.</p></article>
     </div>
   </div>
 </section>
 
-<!-- Reviews -->
-<section class="section section--bone" id="reviews">
+<section class="reviews band-light" id="reviews">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Reviews</p>
-      <h2>What customers say</h2>
-      <p style="display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:600;color:#e7ded3">
-        <span style="color:var(--accent);letter-spacing:2px;font-size:1.15rem">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-        <span>4.5 rating &middot; 16 Google reviews</span>
-      </p>
-      <p style="margin-top:10px">Rated 4.5 stars across 16 Google reviews. A few sample reviews are shown below to illustrate the layout for this demo.</p>
+    <p class="eyebrow dark">Google reviews</p>
+    <h2>What customers say</h2>
+    <p class="lead">Rated 4.5 out of 5 from 17 reviews on Google.</p>
+    <div class="review-grid">
+      <figure class="review">
+        <div class="r-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 120 24" aria-hidden="true"><g fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/><path d="M36 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L36 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M60 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L60 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M84 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L84 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M108 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8-6.1-3.3-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></g></svg></div>
+        <blockquote>Had a aluminum bracket that needed Chroming and had some difficulty with it but the team persevered and got it bang on. The extra mile they took to get it right was amazing Tony and Jess fantastic service, I would highly recommend them for getting chrome done they are up there.</blockquote>
+        <figcaption><b>Adam Gilmore</b><span>Google review</span></figcaption>
+      </figure>
+      <figure class="review">
+        <div class="r-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 120 24" aria-hidden="true"><g fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/><path d="M36 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L36 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M60 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L60 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M84 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L84 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M108 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8-6.1-3.3-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></g></svg></div>
+        <blockquote>Good reliable platers. Excellent finished product. Did all the chrome plating on my classic car. Couldn't be happier!</blockquote>
+        <figcaption><b>Mister T</b><span>Google review</span></figcaption>
+      </figure>
+      <figure class="review">
+        <div class="r-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 120 24" aria-hidden="true"><g fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/><path d="M36 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L36 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M60 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L60 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M84 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L84 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M108 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8-6.1-3.3-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></g></svg></div>
+        <blockquote>Had some claw feet chrome plated and the service and quality was amazing. Cannot recommend highly enough. Thank you so much.</blockquote>
+        <figcaption><b>Graeme Turnbull</b><span>Google review</span></figcaption>
+      </figure>
+      <figure class="review">
+        <div class="r-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 120 24" aria-hidden="true"><g fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/><path d="M36 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L36 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M60 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L60 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M84 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L84 17.3l-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/><path d="M108 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8-6.1-3.3-6.1 3.3 1.4-6.8-5.1-4.7 6.9-.8z"/></g></svg></div>
+        <blockquote>Excellent job on vintage bike handlebar, brake parts, and other bits. Very helpful, great customer service.</blockquote>
+        <figcaption><b>Dave &amp; Anne Kennedy</b><span>Google review</span></figcaption>
+      </figure>
     </div>
-    <div class="rev-grid">
-      <article class="rev-card reveal">
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>"Had the bumpers and trim off my old Holden re-chromed. Came back like glass — better than I expected. Tony talked me through what could and couldn't be saved before starting."</p>
-        <div class="rev-who"><span class="rev-ini">GM</span><div><b>Gary M.</b><span>Riccarton, Christchurch</span></div></div>
-      </article>
-      <article class="rev-card reveal">
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>"Dropped off a batch of brackets for zinc plating. Quick turnaround, fair price and the passivate finish was spot on. Will be back with the next lot."</p>
-        <div class="rev-who"><span class="rev-ini">HW</span><div><b>Hayley W.</b><span>Hornby, Christchurch</span></div></div>
-      </article>
-      <article class="rev-card reveal">
-        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>"Got an old wrought-iron gate dip stripped instead of sandblasted — no warping, no mess, straight back to clean metal. Great advice and easy to deal with."</p>
-        <div class="rev-who"><span class="rev-ini">DT</span><div><b>Dave T.</b><span>Papanui, Christchurch</span></div></div>
-      </article>
-    </div>
+    <a class="btn btn-dark" href="https://www.google.com/maps?cid=14535220544212599023" target="_blank" rel="noopener">See all our Google reviews</a>
   </div>
 </section>
 
-<!-- Review funnel banner -->
-<section class="section funnel">
-  <div class="wrap">
-    <p class="eyebrow">Happy With Your Job?</p>
-    <h2>Leave Pole a review</h2>
-    <div class="funnel-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-    <p style="color:#b6a89b;max-width:46ch;margin:0 auto 26px">It takes 30 seconds and helps other Canterbury locals find a workshop they can trust.</p>
-    <a class="btn btn--primary" href="review.html">Leave a Review</a>
+<section class="leave band-dark">
+  <div class="wrap leave-inner">
+    <div><h2>Happy with the finish?</h2><p>A quick Google review helps the next restorer or tradie find us.</p></div>
+    <a class="btn btn-accent" href="https://www.google.com/maps?cid=14535220544212599023" target="_blank" rel="noopener">Leave us a review</a>
   </div>
 </section>
 
-<!-- Contact -->
-<section class="section section--dark" id="contact">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <p class="eyebrow">Get In Touch</p>
-        <h2>Get a quote on your parts</h2>
-        <p>Tell us what you've got and what you need done. Send through a couple of photos if you can — it helps us quote accurately.</p>
-        <div class="cinfo">
-          <a href="tel:+6433660183"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Phone &middot; or mobile 029 366 0183</small><b>03 366 0183</b></span></a>
-          <a href="mailto:pole.elect@gmail.com"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><b>pole.elect@gmail.com</b></span></a>
-          <a href="https://maps.google.com/?q=80+Mowbray+Street,+Phillipstown,+Christchurch+8023" target="_blank" rel="noopener"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Workshop</small><b>80 Mowbray Street, Phillipstown, Christchurch 8023</b></span></a>
-          <div><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Hours</small><b>Mon–Fri, open from 7:30am</b></span></div>
-        </div>
-      </div>
-      <form class="form reveal" action="https://formsubmit.co/pole.elect@gmail.com" method="POST">
-        <h3>Request a quote</h3>
-        <p>We'll get back to you with the right process and a price.</p>
-        <input type="hidden" name="_subject" value="New quote request — Pole Electroplating website">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none">
-        <div class="row2">
-          <div class="field"><label>Name</label><input type="text" name="Name" required placeholder="Your name"></div>
-          <div class="field"><label>Phone</label><input type="tel" name="Phone" required placeholder="Your number"></div>
-        </div>
-        <div class="row2">
-          <div class="field"><label>Email</label><input type="email" name="Email" placeholder="you@email.com"></div>
-          <div class="field"><label>Suburb</label><input type="text" name="Suburb" placeholder="e.g. Sydenham"></div>
-        </div>
-        <div class="field"><label>Service needed</label>
-          <select name="Service">
-            <option>Zinc plating</option>
-            <option>Chrome plating</option>
-            <option>Nickel plating</option>
-            <option>Paint stripping</option>
-            <option>Rust removal</option>
-            <option>Restoration refinishing</option>
-            <option>Not sure — need advice</option>
-          </select>
-        </div>
-        <div class="field"><label>Tell us about the parts</label><textarea name="Details" placeholder="What are the parts, roughly how many, and what do you need done?"></textarea></div>
-        <button class="btn btn--primary" type="submit">Send Quote Request</button>
-      </form>
+<section class="faq band-bone" id="faq">
+  <div class="wrap faq-wrap">
+    <div>
+      <p class="eyebrow dark">Before you call</p>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>What can you plate?</summary><p>Chrome, zinc, copper and nickel are the finishes we're asked for most. If you're not sure which one suits the part, tell us what it's off and how it will be used and we'll advise.</p></details>
+      <details><summary>How do I get a quote?</summary><p>Call 03 366 0183 or email us with what the part is, roughly how big it is and what you want done. A couple of photos make it much easier to give you a price.</p></details>
+      <details><summary>Can I send parts from outside Christchurch?</summary><p>Yes. Customers courier jobs to us from other parts of the country. Give us a call first so we know it's coming, and include your name, phone number and return address in the box.</p></details>
+      <details><summary>How long will my job take?</summary><p>It depends on the part, the finish and what else is in the workshop that week. Ask when you call and we'll give you an honest idea before you drop it off.</p></details>
+      <details><summary>Do I need to do anything to the part first?</summary><p>Usually it helps to take assemblies apart so we're only handling the pieces being stripped or plated. If you're unsure, ask us before you start pulling things to bits.</p></details>
+      <details><summary>When are you open?</summary><p>Monday to Friday, 7:30am to 4pm, at 80 Mowbray Street, Phillipstown. We're closed on weekends.</p></details>
     </div>
   </div>
 </section>
 
-<!-- Footer -->
+<section class="contact band-dark" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Get a quote on your parts</h2>
+      <ul class="contact-list">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z" fill="currentColor"/></svg><span><b>Phone</b><a href="tel:+6433660183">03 366 0183</a></span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span><b>Email</b><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pole.elect%40gmail.com&amp;su=Quote%20request" target="_blank" rel="noopener">pole.elect&#64;gmail.com</a></span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 005 9.5C5 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span><b>Workshop</b><a href="https://www.google.com/maps?cid=14535220544212599023" target="_blank" rel="noopener">80 Mowbray Street, Phillipstown, Christchurch 8023</a></span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><b>Hours</b>Monday to Friday, 7:30am to 4pm</span></li>
+      </ul>
+    </div>
+    <div class="contact-cta">
+      <a class="big-btn big-call" href="tel:+6433660183"><span>Call for a quote</span><b>03 366 0183</b></a>
+      <a class="big-btn big-mail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pole.elect%40gmail.com&amp;su=Quote%20request&amp;body=Hi%20Tony%2C%0A%0AWhat%20the%20part%20is%3A%0AWhat%20I%20need%20done%3A%0AMy%20phone%20number%3A%0A%0A(Photos%20attached)" target="_blank" rel="noopener"><span>Email us about your parts</span><b>pole.elect&#64;gmail.com</b></a>
+      <p class="contact-note">Send a couple of photos if you can. It makes the quote quicker and more accurate.</p>
+    </div>
+  </div>
+</section>
+
+<section class="map" aria-label="Where to find us">
+  <iframe title="Map showing Pole Electroplating and Paintstrippers, 80 Mowbray Street, Christchurch" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pole+Electroplating+%26+Paintstrippers,+80+Mowbray+Street,+Phillipstown,+Christchurch&amp;output=embed"></iframe>
+</section>
+
+</main>
+
 <footer class="footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="index.html"><span class="brand-mark">P</span><span class="brand-name">Pole<small>Plating &amp; Stripping</small></span></a>
-        <p class="foot-about">Electroplating and chemical paint stripping for restorers, fabricators and manufacturers across Christchurch and Canterbury.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Services</h4>
-        <a href="services.html">Zinc Plating</a>
-        <a href="services.html">Chrome &amp; Nickel</a>
-        <a href="services.html">Paint Stripping</a>
-        <a href="services.html">Rust Removal</a>
-      </div>
-      <div class="foot-col">
-        <h4>Company</h4>
-        <a href="#about">About</a>
-        <a href="#contact">Get a Quote</a>
-        <a href="review.html">Leave a Review</a>
-        <a href="tel:+6433660183">03 366 0183</a>
-      </div>
+  <div class="wrap footer-grid">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l3.6 11.2L35 17.5l-11.4 3.3L20 37l-3.6-16.2L5 17.5l11.4-3.3z" fill="currentColor"/></svg>
+      <span class="brand-text"><b>Pole</b><small>Electroplating &amp; Paintstrippers</small></span>
     </div>
-    <div class="foot-bottom">
-      <span>&copy; 2026 Pole Electroplating &amp; Paintstrippers, Christchurch. All rights reserved.</span>
-      <span><a href="terms.html">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy Policy</a></span>
-    </div>
+    <p>80 Mowbray Street, Phillipstown, Christchurch 8023<br><a href="tel:+6433660183">03 366 0183</a></p>
+    <nav aria-label="Footer"><a href="review.html">Leave a review</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
+  <p class="copy">© <span id="year">2026</span> Pole Electroplating &amp; Paintstrippers, Christchurch</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>
